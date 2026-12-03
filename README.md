@@ -81,6 +81,21 @@ LAIA produce **documentos técnicos formales** (whitepapers) que transforman inv
 | 26 | [CERES: Last-Mile Food Logistics Without a Platform — Surplus from the Field, Carried by Young Self-Employed Couriers](whitepapers/ceres-local-food-logistics.md) | 2026-11-27 | [10.5281/zenodo.24583114](https://doi.org/10.5281/zenodo.24583114) | [PDF](https://github.com/javi-jimenez/laia/releases/latest/download/ceres-local-food-logistics.pdf) |
 <!-- whitepapers-index:end -->
 
+## 📝 Artículos y Notas
+
+La versión legible de la investigación: piezas que explican una idea sin el
+aparato formal del whitepaper. Se publican primero en el blog y se archivan aquí
+con su propio DOI, para que el repositorio contenga el trabajo completo y no solo
+la mitad formal.
+
+📄 **Índice completo:** [`articles/`](articles/README.md)
+
+<!-- articles-index:start -->
+| Date | Article | Where | DOI |
+|------|---------|-------|-----|
+| 2026-12-03 | [From Echoes to Assimilation: The Physics of Shockwaves and the Concept of Meteoectasis](articles/2026-12-03-echoes-to-assimilation-shockwaves.md) | [Blog](https://jimenezgomez.org/blog/2026-12-03-echoes-to-assimilation-shockwaves/) | [10.5281/zenodo.24785208](https://doi.org/10.5281/zenodo.24785208) |
+<!-- articles-index:end -->
+
 ---
 
 ## 💼 Servicios Empresariales

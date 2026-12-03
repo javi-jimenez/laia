@@ -27,6 +27,8 @@ help:
 	@echo "  make deps        Instala dependencias (pandoc + TeX Live) en Ubuntu"
 	@echo "  make index       Regenera el índice de whitepapers en los README"
 	@echo "  make index-check Verifica que el índice esté actualizado (CI)"
+	@echo "  make articles    Regenera el índice de artículos (articles/)"
+	@echo "  make articles-check  Verifica que el índice de artículos esté al día"
 	@echo "  make dois        Escribe el DOI dentro de cada whitepaper"
 	@echo "  make citations   Genera CITATION.cff, references.bib y metadata.json"
 	@echo "  make citations-check  Verifica que la citación esté actualizada (CI)"
@@ -75,6 +77,18 @@ index:
 .PHONY: index-check
 index-check:
 	@$(PYTHON) scripts/whitepaper_index.py --check
+
+# ---------- Índice de artículos ----------
+# Los artículos viven en articles/, no en whitepapers/: no llevan numeración WP,
+# no tienen PDF en la release y su DOI viene de la publicación en el blog, no
+# de zenodo-publish. Por eso tienen generador propio y no tocan el de arriba.
+.PHONY: articles
+articles:
+	@$(PYTHON) scripts/article_index.py
+
+.PHONY: articles-check
+articles-check:
+	@$(PYTHON) scripts/article_index.py --check
 
 # ---------- DOI dentro de cada whitepaper ----------
 # GitHub no admite metaetiquetas por fichero en Markdown: la única forma de

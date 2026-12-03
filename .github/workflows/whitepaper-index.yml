@@ -1,7 +1,8 @@
 name: Whitepaper index
 
-# Keeps the whitepaper tables in README.md and whitepapers/README.md in sync
-# with the front matter of the files in whitepapers/.
+# Keeps two sets of tables in sync with the front matter of their files:
+#   - whitepapers/README.md and README.md  ← whitepapers/
+#   - articles/README.md and README.md     ← articles/
 #
 #  - Pull requests: fails if the index is stale (python scripts/whitepaper_index.py --check)
 #  - Pushes to main: regenerates and commits the index, then re-runs the site
@@ -13,6 +14,7 @@ on:
     paths:
       - "README.md"
       - "whitepapers/**"
+      - "articles/**"
       - "CITATION.cff"
       - "scripts/**"
       - ".github/workflows/whitepaper-index.yml"
@@ -20,6 +22,7 @@ on:
     paths:
       - "README.md"
       - "whitepapers/**"
+      - "articles/**"
       - "CITATION.cff"
       - "scripts/**"
       - ".github/workflows/whitepaper-index.yml"
@@ -50,6 +53,7 @@ jobs:
           python3 scripts/whitepaper_index.py --check
           python3 scripts/whitepaper_citations.py --check
           python3 scripts/whitepaper_dois.py --check
+          python3 scripts/article_index.py --check
 
       - name: Regenerate and commit index
         if: github.event_name != 'pull_request'
@@ -59,6 +63,7 @@ jobs:
           python3 scripts/whitepaper_index.py
           python3 scripts/whitepaper_citations.py
           python3 scripts/whitepaper_dois.py
+          python3 scripts/article_index.py
           if git diff --quiet; then
             echo "Index already up to date; nothing to commit."
             exit 0
