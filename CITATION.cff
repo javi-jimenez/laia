@@ -322,3 +322,15 @@ references:
     url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/ceres-local-food-logistics.md
     doi: 10.5281/zenodo.24583114
     notes: "Draft · CC BY-NC-SA 4.0"
+  - type: report
+    title: "An IPv6 Island Inside a Single /64: NDP Proxying and Stateful NAT66 for Routable Internal Networks When the ISP Delegates No Prefix"
+    authors:
+      - family-names: "Jiménez Gómez"
+        given-names: "Francisco Javier"
+        orcid: https://orcid.org/0009-0007-1082-431X
+    year: 2026
+    date-published: 2026-12-15
+    number: "WP 27"
+    url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/ipv6-island-inside-single-64-ndp-proxy-nat66.md
+    doi: 10.5281/zenodo.25229085
+    notes: "Draft · CC BY-NC-SA 4.0"

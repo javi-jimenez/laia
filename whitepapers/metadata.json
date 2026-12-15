@@ -881,6 +881,44 @@
       "doi": "10.5281/zenodo.24583114",
       "conceptDoi": "10.5281/zenodo.24583102",
       "zenodoRecord": 24583114
+    },
+    {
+      "order": 27,
+      "slug": "ipv6-island-inside-single-64-ndp-proxy-nat66",
+      "citationId": "laia-ipv6-island-inside-single-64-ndp-proxy-nat66",
+      "title": "An IPv6 Island Inside a Single /64: NDP Proxying and Stateful NAT66 for Routable Internal Networks When the ISP Delegates No Prefix",
+      "authors": [
+        {
+          "name": "Francisco Javier Jiménez Gómez",
+          "orcid": "0009-0007-1082-431X",
+          "affiliation": "Brisecom SL / LAIA Project"
+        }
+      ],
+      "affiliation": "Brisecom / LAIA Project",
+      "date": "2026-12-15",
+      "year": "2026",
+      "version": "1.0",
+      "status": "Draft",
+      "license": "CC BY-NC-SA 4.0",
+      "topic": "IPv6, NDP proxying, NAT66, CPE, SLAAC, no DHCPv6-PD, overlay networks",
+      "keywords": [
+        "IPv6 /64",
+        "SLAAC",
+        "DHCPv6-PD",
+        "Neighbor Discovery",
+        "NDP proxy",
+        "NAT66",
+        "MASQUERADE",
+        "stateful firewall",
+        "WireGuard",
+        "overlay network",
+        "carrier-grade NAT"
+      ],
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/ipv6-island-inside-single-64-ndp-proxy-nat66.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/ipv6-island-inside-single-64-ndp-proxy-nat66.pdf",
+      "doi": "10.5281/zenodo.25229085",
+      "conceptDoi": null,
+      "zenodoRecord": 25229085
     }
   ]
 }

@@ -109,6 +109,12 @@
     "publishedAt": "2026-11-19T01:01:56.686984+00:00",
     "environment": "production"
   },
+  "ipv6-island-inside-single-64-ndp-proxy-nat66": {
+    "doi": "10.5281/zenodo.25229085",
+    "zenodoRecord": 25229085,
+    "publishedAt": "2026-12-15T08:40:58.952415+00:00",
+    "environment": "production"
+  },
   "laia-operational-framework": {
     "doi": "10.5281/zenodo.24356479",
     "zenodoRecord": 24356479,
