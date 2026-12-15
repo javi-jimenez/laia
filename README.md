@@ -94,6 +94,7 @@ la mitad formal.
 <!-- articles-index:start -->
 | Date | Article | Where | DOI |
 |------|---------|-------|-----|
+| 2026-12-15 | [The /128 That Wasn't: An IPv6 Island Inside a Single /64](articles/2026-12-15-ipv6-island-inside-a-single-64.md) | [Blog](https://jimenezgomez.org/blog/2026-12-15-ipv6-island-inside-a-single-64/) | [10.5281/zenodo.25236804](https://doi.org/10.5281/zenodo.25236804) |
 | 2026-12-03 | [From Echoes to Assimilation: The Physics of Shockwaves and the Concept of Meteoectasis](articles/2026-12-03-echoes-to-assimilation-shockwaves.md) | [Blog](https://jimenezgomez.org/blog/2026-12-03-echoes-to-assimilation-shockwaves/) | [10.5281/zenodo.24785208](https://doi.org/10.5281/zenodo.24785208) |
 <!-- articles-index:end -->
 
