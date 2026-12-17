@@ -344,7 +344,7 @@ references:
     date-published: 2026-12-17
     number: "WP 28"
     url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/assimilation-regime-operational-tests.md
-    doi: 10.5281/zenodo.25324563
+    doi: 10.5281/zenodo.25324757
     notes: "Draft · CC BY-NC-SA 4.0"
   - type: report
     title: "Absorption, Deflection and Disruption: Impact Regimes for Red Team Attacks and Blue Team Defence"
@@ -356,5 +356,5 @@ references:
     date-published: 2026-12-17
     number: "WP 29"
     url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/absorption-deflection-disruption-cyber-defence.md
-    doi: 10.5281/zenodo.25324601
+    doi: 10.5281/zenodo.25324792
     notes: "Draft · CC BY-NC-SA 4.0"
