@@ -9,10 +9,15 @@ order: 28
 topic: "Impact physics, outcome regimes, operational tests, planetary accretion, Earth–Moon"
 tags: ["planetary science", "impact physics", "accretion", "outcome regimes", "Earth-Moon", "isotopic homogenisation", "terminology"]
 keywords: ["meteoectasis", "specific impact energy", "disruption threshold", "latent heat of fusion", "hit-and-run", "accretionary impact", "perfect merger", "synestia", "Theia"]
+doi: "10.5281/zenodo.25324563"
 license: "CC BY-NC-SA 4.0"
 ---
 
 # Meteoectasis in Practice: Operational Tests for the Assimilation Regime in Planetary Impacts
+
+<!-- doi:start -->
+> **DOI:** [10.5281/zenodo.25324563](https://doi.org/10.5281/zenodo.25324563) · Zenodo · cite this version
+<!-- doi:end -->
 
 **Author:** Francisco Javier Jiménez Gómez
 

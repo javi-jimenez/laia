@@ -1,4 +1,10 @@
 {
+  "absorption-deflection-disruption-cyber-defence": {
+    "doi": "10.5281/zenodo.25324601",
+    "zenodoRecord": 25324601,
+    "publishedAt": "2026-12-17T10:42:50.753386+00:00",
+    "environment": "production"
+  },
   "acs-assistant-context-standard": {
     "doi": "10.5281/zenodo.24356455",
     "zenodoRecord": 24356455,
@@ -15,6 +21,12 @@
     "doi": "10.5281/zenodo.24356506",
     "zenodoRecord": 24356506,
     "publishedAt": "2026-11-19T01:02:43.616101+00:00",
+    "environment": "production"
+  },
+  "assimilation-regime-operational-tests": {
+    "doi": "10.5281/zenodo.25324563",
+    "zenodoRecord": 25324563,
+    "publishedAt": "2026-12-17T10:41:23.517929+00:00",
     "environment": "production"
   },
   "brisecom-year-zero-subsistence-threshold": {

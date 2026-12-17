@@ -9,10 +9,15 @@ order: 29
 topic: "Cyber defence, intrusion tolerance, resilience, impact regimes, red team / blue team"
 tags: ["cybersecurity", "red team", "blue team", "resilience", "intrusion tolerance", "incident response", "terminology"]
 keywords: ["attack absorption", "deflection", "disruption", "intrusion tolerance", "absorptive capacity", "resilience", "defence in depth", "incident response", "impact regimes"]
+doi: "10.5281/zenodo.25324601"
 license: "CC BY-NC-SA 4.0"
 ---
 
 # Absorption, Deflection and Disruption: Impact Regimes for Red Team Attacks and Blue Team Defence
+
+<!-- doi:start -->
+> **DOI:** [10.5281/zenodo.25324601](https://doi.org/10.5281/zenodo.25324601) · Zenodo · cite this version
+<!-- doi:end -->
 
 **Author:** Francisco Javier Jiménez Gómez
 

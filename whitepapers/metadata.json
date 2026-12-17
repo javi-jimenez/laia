@@ -952,9 +952,9 @@
       ],
       "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/assimilation-regime-operational-tests.md",
       "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/assimilation-regime-operational-tests.pdf",
-      "doi": null,
+      "doi": "10.5281/zenodo.25324563",
       "conceptDoi": null,
-      "zenodoRecord": null
+      "zenodoRecord": 25324563
     },
     {
       "order": 29,
@@ -988,9 +988,9 @@
       ],
       "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/absorption-deflection-disruption-cyber-defence.md",
       "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/absorption-deflection-disruption-cyber-defence.pdf",
-      "doi": null,
+      "doi": "10.5281/zenodo.25324601",
       "conceptDoi": null,
-      "zenodoRecord": null
+      "zenodoRecord": 25324601
     }
   ]
 }
