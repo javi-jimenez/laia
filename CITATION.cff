@@ -334,3 +334,25 @@ references:
     url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/ipv6-island-inside-single-64-ndp-proxy-nat66.md
     doi: 10.5281/zenodo.25229085
     notes: "Draft · CC BY-NC-SA 4.0"
+  - type: report
+    title: "Meteoectasis in Practice: Operational Tests for the Assimilation Regime in Planetary Impacts"
+    authors:
+      - family-names: "Jiménez Gómez"
+        given-names: "Francisco Javier"
+        orcid: https://orcid.org/0009-0007-1082-431X
+    year: 2026
+    date-published: 2026-12-17
+    number: "WP 28"
+    url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/assimilation-regime-operational-tests.md
+    notes: "Draft · CC BY-NC-SA 4.0"
+  - type: report
+    title: "Absorption, Deflection and Disruption: Impact Regimes for Red Team Attacks and Blue Team Defence"
+    authors:
+      - family-names: "Jiménez Gómez"
+        given-names: "Francisco Javier"
+        orcid: https://orcid.org/0009-0007-1082-431X
+    year: 2026
+    date-published: 2026-12-17
+    number: "WP 29"
+    url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/absorption-deflection-disruption-cyber-defence.md
+    notes: "Draft · CC BY-NC-SA 4.0"

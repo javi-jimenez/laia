@@ -919,6 +919,78 @@
       "doi": "10.5281/zenodo.25229085",
       "conceptDoi": null,
       "zenodoRecord": 25229085
+    },
+    {
+      "order": 28,
+      "slug": "assimilation-regime-operational-tests",
+      "citationId": "laia-assimilation-regime-operational-tests",
+      "title": "Meteoectasis in Practice: Operational Tests for the Assimilation Regime in Planetary Impacts",
+      "authors": [
+        {
+          "name": "Francisco Javier Jiménez Gómez",
+          "orcid": "0009-0007-1082-431X",
+          "affiliation": "Brisecom SL / LAIA Project"
+        }
+      ],
+      "affiliation": "Brisecom / LAIA Project",
+      "date": "2026-12-17",
+      "year": "2026",
+      "version": "1.0",
+      "status": "Draft",
+      "license": "CC BY-NC-SA 4.0",
+      "topic": "Impact physics, outcome regimes, operational tests, planetary accretion, Earth–Moon",
+      "keywords": [
+        "meteoectasis",
+        "specific impact energy",
+        "disruption threshold",
+        "latent heat of fusion",
+        "hit-and-run",
+        "accretionary impact",
+        "perfect merger",
+        "synestia",
+        "Theia"
+      ],
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/assimilation-regime-operational-tests.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/assimilation-regime-operational-tests.pdf",
+      "doi": null,
+      "conceptDoi": null,
+      "zenodoRecord": null
+    },
+    {
+      "order": 29,
+      "slug": "absorption-deflection-disruption-cyber-defence",
+      "citationId": "laia-absorption-deflection-disruption-cyber-defence",
+      "title": "Absorption, Deflection and Disruption: Impact Regimes for Red Team Attacks and Blue Team Defence",
+      "authors": [
+        {
+          "name": "Francisco Javier Jiménez Gómez",
+          "orcid": "0009-0007-1082-431X",
+          "affiliation": "Brisecom SL / LAIA Project"
+        }
+      ],
+      "affiliation": "Brisecom / LAIA Project",
+      "date": "2026-12-17",
+      "year": "2026",
+      "version": "1.0",
+      "status": "Draft",
+      "license": "CC BY-NC-SA 4.0",
+      "topic": "Cyber defence, intrusion tolerance, resilience, impact regimes, red team / blue team",
+      "keywords": [
+        "attack absorption",
+        "deflection",
+        "disruption",
+        "intrusion tolerance",
+        "absorptive capacity",
+        "resilience",
+        "defence in depth",
+        "incident response",
+        "impact regimes"
+      ],
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/absorption-deflection-disruption-cyber-defence.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/absorption-deflection-disruption-cyber-defence.pdf",
+      "doi": null,
+      "conceptDoi": null,
+      "zenodoRecord": null
     }
   ]
 }
