@@ -991,6 +991,40 @@
       "doi": "10.5281/zenodo.25324792",
       "conceptDoi": null,
       "zenodoRecord": 25324792
+    },
+    {
+      "order": 30,
+      "slug": "microcd-gitops-delivery-pattern",
+      "citationId": "laia-microcd-gitops-delivery-pattern",
+      "title": "microCD: a GitOps delivery pattern you can read in one sitting",
+      "authors": [
+        {
+          "name": "Francisco Javier Jiménez Gómez",
+          "orcid": "0009-0007-1082-431X",
+          "affiliation": "Brisecom SL / LAIA Project"
+        }
+      ],
+      "affiliation": "Brisecom / LAIA Project",
+      "date": "2026-12-31",
+      "year": "2026",
+      "version": "1.0",
+      "status": "Draft",
+      "license": "CC BY-NC-SA 4.0",
+      "topic": "GitOps, CI/CD, delivery pipelines, git hooks, REST, Kubernetes, self-hosting",
+      "keywords": [
+        "microCD",
+        "post-receive hook",
+        "REST listener",
+        "kubectl apply",
+        "GitOps without platform",
+        "delivery pipeline",
+        "vendored-free CI/CD"
+      ],
+      "url": "https://github.com/javi-jimenez/laia/blob/main/whitepapers/microcd-gitops-delivery-pattern.md",
+      "pdfUrl": "https://github.com/javi-jimenez/laia/releases/latest/download/microcd-gitops-delivery-pattern.pdf",
+      "doi": "10.5281/zenodo.25842865",
+      "conceptDoi": null,
+      "zenodoRecord": 25842865
     }
   ]
 }

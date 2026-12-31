@@ -145,6 +145,12 @@
     "publishedAt": "2026-11-19T01:02:52.306472+00:00",
     "environment": "production"
   },
+  "microcd-gitops-delivery-pattern": {
+    "doi": "10.5281/zenodo.25842865",
+    "zenodoRecord": 25842865,
+    "publishedAt": "2026-12-31T18:13:20.933352+00:00",
+    "environment": "production"
+  },
   "neptuno-trident-three-layers-resilience": {
     "doi": "10.5281/zenodo.24356499",
     "zenodoRecord": 24356499,

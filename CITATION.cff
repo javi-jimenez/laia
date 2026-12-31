@@ -358,3 +358,15 @@ references:
     url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/absorption-deflection-disruption-cyber-defence.md
     doi: 10.5281/zenodo.25324792
     notes: "Draft · CC BY-NC-SA 4.0"
+  - type: report
+    title: "microCD: a GitOps delivery pattern you can read in one sitting"
+    authors:
+      - family-names: "Jiménez Gómez"
+        given-names: "Francisco Javier"
+        orcid: https://orcid.org/0009-0007-1082-431X
+    year: 2026
+    date-published: 2026-12-31
+    number: "WP 30"
+    url: https://github.com/javi-jimenez/laia/blob/main/whitepapers/microcd-gitops-delivery-pattern.md
+    doi: 10.5281/zenodo.25842865
+    notes: "Draft · CC BY-NC-SA 4.0"
