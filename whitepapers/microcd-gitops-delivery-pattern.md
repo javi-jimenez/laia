@@ -9,10 +9,15 @@ order: 30
 topic: "GitOps, CI/CD, delivery pipelines, git hooks, REST, Kubernetes, self-hosting"
 tags: ["GitOps", "CI/CD", "git hooks", "Kubernetes", "k0s", "REST", "self-hosting", "microCD"]
 keywords: ["microCD", "post-receive hook", "REST listener", "kubectl apply", "GitOps without platform", "delivery pipeline", "vendored-free CI/CD"]
+doi: "10.5281/zenodo.25842865"
 license: "CC BY-NC-SA 4.0"
 ---
 
 # microCD: a GitOps delivery pattern you can read in one sitting
+
+<!-- doi:start -->
+> **DOI:** [10.5281/zenodo.25842865](https://doi.org/10.5281/zenodo.25842865) · Zenodo · cite this version
+<!-- doi:end -->
 
 **Whitepaper · Francisco Javier Jiménez Gómez · BRISECOM S.L. · 2026-12-31**
 ORCID: [0009-0007-1082-431X](https://orcid.org/0009-0007-1082-431X)
